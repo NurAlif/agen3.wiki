@@ -1,0 +1,18 @@
+**Trainer setup:** sistem untuk melatih model deep learning
+**Requirements:**
+1. Min NVIDIA GPU Maxwell
+2. Min RAM 8GB
+3. OS Linux 
+
+**Overview Steps:**
+1. Install Linux OS
+2. Install coding-env
+2. Install Driver NVIDIA GPU
+3. Install Python
+4. Install CUDA
+5. Install CUDNN
+6. Install TensorRT
+7. Install PyCuda
+8. Install OpenCV
+9. Install Pytorch
+10. Install Ultralitics, Supergradients, dll
