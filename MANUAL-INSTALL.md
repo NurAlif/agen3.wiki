@@ -71,8 +71,8 @@ Next gen jetson aman untuk upgrade > 3.7.
 
 ### Downlaod wheels:
 
-[torch 1.10.0 py37 cuda10.2](https://drive.google.com/drive/folders/14V6MrLQZwDs50mGuxl-tJEmgQKCZNuSt?usp=sharing)
-[tensorrt 8.2.1.8 py37 cuda 10.2](https://drive.google.com/drive/folders/14V6MrLQZwDs50mGuxl-tJEmgQKCZNuSt?usp=sharing)
+[torch 1.10.0 py37 cuda10.2](https://drive.google.com/file/d/1nmLyLR_EMVfGUZqq6ma-RDbW0EjEPF5F/view?usp=sharing)
+[tensorrt 8.2.1.8 py37 cuda 10.2](https://drive.google.com/file/d/1Cc68L5vhlNStPMMSiDrk3JUuIKCzGFKH/view?usp=sharing)
 
 # INSTALL PYTHON 3.7
 ```
@@ -124,6 +124,12 @@ sudo apt install python3.7-dev
 `pip3 install simple-pid`
 
 `pip3 install simple-websocket-server`
+
+`pip3 install --upgrade pip`
+
+`python3 -m pip install --upgrade setuptools`
+
+`sudo apt-get install libsrtp2-dev`
 
 `pip3 install aiortc`
 
