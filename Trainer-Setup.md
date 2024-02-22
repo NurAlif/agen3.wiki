@@ -1,8 +1,10 @@
 **Trainer setup:** sistem untuk melatih model deep learning
+
 **Requirements:**
 1. Min NVIDIA GPU Maxwell
 2. Min RAM 8GB
 3. OS Linux 
+4. Min SSD 128GB
 
 **Overview Steps:**
 1. Install Linux OS
