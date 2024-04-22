@@ -12,9 +12,11 @@
 2. Install Driver NVIDIA GPU
 3. Install Python
 4. Install CUDA
+yolov7-nas: CUDA 11.3
 5. Install CUDNN
 6. Install TensorRT
 7. Install PyCuda
 8. Install OpenCV
 9. Install Pytorch
+yolov7-nas: 1.11
 10. Install Ultralitics, Supergradients, dll
