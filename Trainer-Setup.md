@@ -14,7 +14,7 @@
 4. Install CUDA
 yolov7-nas: CUDA 11.3
 5. Install CUDNN : 8.2.1
-6. Install TensorRT : 8.5.3
+6. Install TensorRT : 8.0.3
 7. Install PyCuda
 8. Install OpenCV
 9. Install Pytorch
