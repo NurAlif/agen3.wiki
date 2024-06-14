@@ -157,11 +157,15 @@ pip3 install pycuda --user
 ### Numpy
 Gunakan numpy versi 1.21.6 atau build torch sendiri.
 
+```
+pip3 install numpy==1.21.6
+```
+
 
 ### Install JTOP
 JTOP untuk monitoring resource.
 
-`sudo -H pip install -U jetson-stats`
+`sudo -H pip3 install -U jetson-stats`
 `sudo reboot`
 
 Jalankan jtop:
@@ -190,7 +194,7 @@ TensorRT sudah terinstall (8.2 GA), Gunakan TensorRT yang paling tinggi tapi sup
 
 Karena upgrade ke python versi 3.7 maka harus install TensorRT untuk Python3.7. Gunakan Wheel ini:
 
-[TensorRT 8.2.1.8 py37]()
+[tensorrt 8.2.1.8 py37 cuda 10.2](https://drive.google.com/file/d/1Cc68L5vhlNStPMMSiDrk3JUuIKCzGFKH/view?usp=sharing)
 
 Install Wheel:
 `pip3 install [file wheel]`
@@ -207,6 +211,12 @@ Bila butuh versi custom bisa clone repository pada branch release8.2 secara recu
 `git submodule update --init --recursive`
 
 Ikuti langkah [Docs official](https://github.com/NVIDIA/TensorRT/tree/release/8.2/python#readme)
+
+Build nya disamain kayak tempat github.com
+Terus di lihat adalah file yang gak ke clone, terus di clone manual
+Ada beberapa path di dalam build.sh juga yang di ubah 
+Onnx protobuf
+pyconfig dari yang mana aja boleh
 
 # Install Torch
 Harus pakai versi < 2.0, lebih butuh cuda versi > 11. (currently impossible).
@@ -228,9 +238,7 @@ Pakai setuptools versi `setuptools==58.3.0` lebih tinggi ada error version.
 
 ##### Download wheel torch sesuai dengan versi python :
 
-[wheel python 3.6](https://drive.google.com/uc?id=1TqC6_2cwqiYacjoLhLgrZoap6-sVL2sd)
-
-[wheel python 3.7](https://drive.google.com/drive/folders/14V6MrLQZwDs50mGuxl-tJEmgQKCZNuSt?usp=sharing)
+[torch 1.10.0 py37 cuda10.2](https://drive.google.com/file/d/1nmLyLR_EMVfGUZqq6ma-RDbW0EjEPF5F/view?usp=sharing)
 
 pakai wget atau gdown atau copas lewat ftpclient:
 `wget [link ke download wheel]`
