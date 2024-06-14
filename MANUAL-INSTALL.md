@@ -357,6 +357,14 @@ Sesuaikan nama user:
 
 install semua yang dibutuhkan dengan `pip3 install ...`
 
+`nano ~/.bashrc`
+
+```
+source /home/name/agen3/devel/setup.sh
+```
+
+`source ~/.bashrc`
+
 ### SETUP WEBSERVER
 `sudo apt install apache2`
 
@@ -367,7 +375,7 @@ Download www dan tarus di workspace:
 `chmod -R 777 www/`
 
 ```
-<Directory /home/jetson/robotis/www>     # EDIT BARIS INI (SESUAIKAN NAMA USER)
+<Directory /home/name/agen3/www>     # EDIT BARIS INI (SESUAIKAN NAMA USER)
         Options Indexes FollowSymLinks
         AllowOverride None
         Require all granted
