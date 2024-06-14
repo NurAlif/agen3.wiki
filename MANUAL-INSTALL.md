@@ -274,7 +274,7 @@ check dengan `free -m` pastikan swap sudah lebih dari 4gb.
 
 `wget https://github.com/Qengineering/Install-OpenCV-Jetson-Nano/raw/main/OpenCV-4-6-0.sh`
 
-masuk super user sebelum jalankan file agar tidak error `sudo su`
+`chmod +x ./OpenCV-4-6-0.sh`
 
 jalankan file `./OpenCV-4-6-0.sh`
 
@@ -292,6 +292,10 @@ bisa link atau move folder cv2 di lokasi python module yang benar.
 
 misal lokasi yang benar di `/usr/lib/python3.7/site-packages/cv2`:
 `ln -s /usr/lib/python3.7/site-packages/cv2 /usr/local/lib/python3.7/dist-packages/cv2`
+
+edit isi dari opencv diarahkan ke folder .local…./site-packages
+
+/usr/lib/python3/dist-packages
 
 # Install ROS
 
@@ -341,21 +345,17 @@ ROS melodic butuh gccg++11
 
 Sesuaikan nama user:
 
-`sudo bash -c 'echo "@jetson - rtprio 99" > /etc/security/limits.d/robotis-rtprio.conf'`
+`sudo bash -c 'echo "@name - rtprio 99" > /etc/security/limits.d/robotis-rtprio.conf'`
 
-`sudo gpasswd -a jetson dialout`
+`sudo gpasswd -a name dialout`
 
-`sudo usermod -aG dialout jetson`
+`sudo usermod -aG dialout name`
 
-`mkdir robotis`
-
-download src.zip di folder robotis
-
-[src.zip](https://github.com/NurAlif/robot1/releases/download/kkk/src.zip)
-
-`unzip src.zip`
+`git clone ...`
 
 `catkin_make`
+
+install semua yang dibutuhkan dengan `pip3 install ...`
 
 ### SETUP WEBSERVER
 `sudo apt install apache2`
@@ -388,6 +388,8 @@ Restart service:
 # Persistence USB-port
 
 [referensi docs](https://inegm.medium.com/persistent-names-for-usb-serial-devices-in-linux-dev-ttyusbx-dev-custom-name-fd49b5db9af1)
+
+Tancapkan dulu u2d2 nya ke port USB
 
 Temukan opencr atau u2d2 ada di port apa
 
