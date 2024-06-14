@@ -386,7 +386,7 @@ Edit 000-default.conf:
 
 ```
         ServerAdmin webmaster@localhost
-        DocumentRoot /home/jetson/robotis/www  # EDIT BARIS INI
+        DocumentRoot /home/name/agen3/www  # EDIT BARIS INI
 
         # Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
 ```
