@@ -146,6 +146,7 @@ edit `~/.bashrc`
 ```
 export PATH=/usr/local/cuda-10.2/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+export PYTHONPATH=/home/pono/.local/lib/python3.7/site-packages/:$PYTHONPATH
 ```
 
 ```
